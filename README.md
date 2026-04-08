@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, eu sou Ruan Carlos Leite 👋
 
+## 🚀 Sobre mim
+- Aluno do Entra21
+- Estudando programação
+- Foco em Front-end
 
-**ruancarlosleite/ruancarlosleite** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📖 Estou aprendendo
+- HTML
+- CSS
+- JavaScript
+- Git e GitHub
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
+- ## 📫 Contato
+- Email: ruancarlosleite012@gmail.com
+- LinkedIn: https://www.linkedin.com/in/ruan-carlos-leite/
+- Instagran: https://www.instagram.com/ruan_carlos_leite/
